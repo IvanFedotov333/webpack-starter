@@ -1,0 +1,1 @@
+(()=>{"use strict";console.log("my menu"),console.log("burger-fsfdgvsbgbs"),(()=>{const o="my slider";console.log(o),console.log(o)})(),console.log("my best slider"),console.log("Hello, i'm Webpack watch")})();

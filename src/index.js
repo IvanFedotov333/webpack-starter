@@ -2,6 +2,6 @@ import burgerModule from "./modules/burger";
 import sliderOne from "./modules/slider";
 import sliderTwo from "./modules/badScript";
 
-// burger();
-// sliderOne();
-// sliderTwo();
+burgerModule();
+sliderOne();
+sliderTwo();
